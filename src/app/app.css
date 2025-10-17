@@ -1,0 +1,138 @@
+
+.imgcontainer {
+  max-width: 1170px;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.imgcontainer .gallery img {
+  float: left;
+  width: 20%;
+  height: auto;
+  border: 2px solid #fff;
+  -webkit-transition: -webkit-transform .15s ease;
+  -moz-transition: -moz-transform .15s ease;
+  -o-transition: -o-transform .15s ease;
+  -ms-transition: -ms-transform .15s ease;
+  transition: transform .15s ease;
+  position: relative;
+}
+
+.main {
+        border: blue;
+        border-width: 1000;
+        color: blue;
+        width: 50%;
+        text-align: center;
+}
+
+.apptitle {
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 14px;
+        font-weight: 1000;
+        color: blue;
+        width: 50%;
+        text-align: center;
+}
+
+.component {
+        color: rgb(212,0,255);
+        text-align: center;
+        font-weight: 1000;
+        display: block
+}
+
+.table {
+        width: 500px;
+}
+
+.background-full-opacity {
+        opacity: 1;
+        transition: opacity 0.5s ease-in-out; /* Adjust duration and timing function */
+}
+
+.background-faded {
+        opacity: 0; /* Or a lower value like 0.3 for partial fade */
+        transition: opacity 0.5s ease-in-out;
+}
+
+.app-container {
+        min-height: 100vh; /* Ensure the container covers the full viewport height */
+        transition: opacity 0.1s ease-in-out; /* Adjust duration and timing function */
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+}
+
+.home-background {
+        background-image: url('../../public/images/Bike-Ride2.png');
+        transition: opacity 0.1s ease-in-out; /* Adjust duration and timing function */
+        min-height: 100vh; /* Ensure the container covers the full viewport height */
+        background-position: center center;
+        background-size: cover;
+}
+
+.other-background {
+        content: "";
+        position: absolute;
+        inset: 0;
+        /* background-image: linear-gradient( hsl(240 100% 20% / 0.6), hsl(0 100% 15% / 0.6)) */
+        background-image: url('../../public/images/banner-images/banner-image-1.jpg');
+        z-index: -1;
+        transition: opacity 0.1s ease-in-out; /* Adjust duration and timing function */
+        min-height: 100vh; /* Ensure the container covers the full viewport height */
+        background-position: center center;
+        background-size: cover;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Distributes components along the main axis */
+  align-items: center; /* Centers items on the cross axis */
+  
+  position: relative; 
+  background-image: url('../../public/images/banner-images/banner-image-1.jpg');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    "header"
+    "content";
+  
+  position: relative;
+  background-image: url('../../public/images/banner-images/banner-image-1.jpg');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+app-header {
+  grid-area: header;
+}
+
+app-main-content {
+  grid-area: content;
+}
+
+.background-container {
+  /* This is the key that enables the absolute positioning of children */
+  position: relative; 
+  
+  /* Use a background image property */
+  background-image: url('../../public/images/banner-images/banner-image-1.jpg');
+
+  /* These properties help with image display */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Set a fixed height or min-height for the container */
+  min-height: 100vh; /* This makes the container full-screen */
+  width: 100%;
+}
